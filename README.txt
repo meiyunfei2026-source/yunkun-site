@@ -1,7 +1,14 @@
 # 深圳市云焜科技有限公司 官网 · 部署与 GEO 说明
 
-## 文件清单
-- `index.html` 首页（中英双语 + Schema 结构化数据）
+## 文件清单（7 个页面 + 4 个文本文件）
+- `index.html` 首页：首屏、关键信息、数据条、服务摘要、热门型号
+- `products.html` 产品目录：全部产品 + 品类筛选 + 详情弹窗 + 询盘预填
+- `services.html` 服务与采购：六条业务线 + 项目展示
+- `why-us.html` 优势：五条核心卖点（15 年 3C 制造、OEM/ODM、CE/FCC/RoHS、覆盖欧美澳、低 MOQ）+ 日常合作方式 + 数据条 + 项目展示
+- `process.html` 流程：从询盘到交付六步
+- `faq.html` 常见问题（带 FAQPage 结构化数据）
+- `contact.html` 联系：WhatsApp / 邮箱 / 询盘表单
+- 每个页面自带独立 title、description、canonical 与 hreflang，导航互链
 - `style.css` 样式
 - `script.js` 语言切换、移动端菜单、询盘表单
 - `llms.txt` 面向 AI 助手的站点索引
@@ -49,3 +56,15 @@
 ## 注意
 - GitHub Pages 在大陆访问不稳定，面向海外客户更合适。
 - 绑定自有域名后再改一次 siteUrl，重新生成。
+
+
+## Pages
+- https://www.szykun.com/ — Phone, Tablet  Accessories Sourced from Shenzhen
+- https://www.szykun.com/products.html — Product Catalog
+- https://www.szykun.com/services.html — Services & Sourcing
+- https://www.szykun.com/why-us.html — Why YUNKUN
+- https://www.szykun.com/process.html — How We Work
+- https://www.szykun.com/faq.html — Frequently Asked Questions
+- https://www.szykun.com/contact.html — Contact YUNKUN
+
+Edit any page in generator.html, then re-export the ZIP and replace all files on GitHub.
