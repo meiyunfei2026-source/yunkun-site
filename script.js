@@ -31,6 +31,16 @@
       if (t) { e.preventDefault(); t.scrollIntoView({ behavior:'smooth' }); }
     });
   });
+  document.addEventListener('error', function(e){
+    var img = e.target;
+    if (!img || img.tagName !== 'IMG') return;
+    var n = parseInt(img.getAttribute('data-retry') || '0', 10);
+    if (n >= 2) return;
+    img.setAttribute('data-retry', String(n + 1));
+    var base = (img.getAttribute('src') || '').split('?')[0];
+    if (!base) return;
+    setTimeout(function(){ img.src = base + '?r=' + (n + 1) + '-' + Date.now(); }, 700 * (n + 1));
+  }, true);
   var chips = document.querySelectorAll('.chip');
   if (chips.length) {
     chips.forEach(function(btn){
@@ -148,9 +158,9 @@
   var form = document.getElementById('inquiryForm');
   if (form) {
     var msg = document.getElementById('formMessage');
-    var web3 = "51201cfd-abd8-4480-b547-ec39b6416412";
-    var waNum = "8619875327696";
-    var mailTo = "elaine@szykun.com";
+    var web3 = "";
+    var waNum = "";
+    var mailTo = "";
     var waBox = document.getElementById('formAlt');
     function inquiryText(src){
       return 'Name: ' + (src.name || '') + '\nEmail: ' + (src.email || '') + '\nCompany: ' + (src.company || '') + '\nCountry: ' + (src.country || '') + '\n\n' + (src.message || '');
@@ -200,3 +210,4 @@
     });
   }
 })();
+//（注：内容由AI生成）
