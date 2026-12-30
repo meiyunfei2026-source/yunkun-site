@@ -158,9 +158,9 @@
   var form = document.getElementById('inquiryForm');
   if (form) {
     var msg = document.getElementById('formMessage');
-    var web3 = "";
-    var waNum = "";
-    var mailTo = "";
+    var web3 = "70b6ba91-0ac5-48dc-b4da-2b9feb5ff917";
+    var waNum = "8619875327696";
+    var mailTo = "elaine@szyunkun.com";
     var waBox = document.getElementById('formAlt');
     function inquiryText(src){
       return 'Name: ' + (src.name || '') + '\nEmail: ' + (src.email || '') + '\nCompany: ' + (src.company || '') + '\nCountry: ' + (src.country || '') + '\n\n' + (src.message || '');
@@ -210,4 +210,3 @@
     });
   }
 })();
-//（注：内容由AI生成）

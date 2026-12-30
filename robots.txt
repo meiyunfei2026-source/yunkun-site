@@ -46,5 +46,5 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://szykun.com/sitemap.xml
-# LLM-friendly index: https://szykun.com/llms.txt
+Sitemap: https://www.szyunkun.com/sitemap.xml
+# LLM-friendly index: https://www.szyunkun.com/llms.txt

@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://szykun.com/</loc>
+    <loc>https://www.szyunkun.com/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/?lang=zh"/>
   </url>
   <url>
-    <loc>https://szykun.com/products.html</loc>
+    <loc>https://www.szyunkun.com/products.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/products.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/products.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/products.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/products.html?lang=zh"/>
   </url>
   <url>
-    <loc>https://szykun.com/services.html</loc>
+    <loc>https://www.szyunkun.com/services.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/services.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/services.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/services.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/services.html?lang=zh"/>
   </url>
   <url>
-    <loc>https://szykun.com/why-us.html</loc>
+    <loc>https://www.szyunkun.com/why-us.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/why-us.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/why-us.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/why-us.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/why-us.html?lang=zh"/>
   </url>
   <url>
-    <loc>https://szykun.com/process.html</loc>
+    <loc>https://www.szyunkun.com/process.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/process.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/process.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/process.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/process.html?lang=zh"/>
   </url>
   <url>
-    <loc>https://szykun.com/faq.html</loc>
+    <loc>https://www.szyunkun.com/faq.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/faq.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/faq.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/faq.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/faq.html?lang=zh"/>
   </url>
   <url>
-    <loc>https://szykun.com/contact.html</loc>
+    <loc>https://www.szyunkun.com/contact.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://szykun.com/contact.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://szykun.com/contact.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.szyunkun.com/contact.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.szyunkun.com/contact.html?lang=zh"/>
   </url>
 </urlset>
