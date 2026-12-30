@@ -59,12 +59,12 @@
 
 
 ## Pages
-- https://www.szykun.com/ — Phone, Tablet  Accessories Sourced from Shenzhen
-- https://www.szykun.com/products.html — Product Catalog
-- https://www.szykun.com/services.html — Services & Sourcing
-- https://www.szykun.com/why-us.html — Why YUNKUN
-- https://www.szykun.com/process.html — How We Work
-- https://www.szykun.com/faq.html — Frequently Asked Questions
-- https://www.szykun.com/contact.html — Contact YUNKUN
+- https://szykun.com/ — Phone, Tablet  Accessories Sourced from Shenzhen
+- https://szykun.com/products.html — Product Catalog
+- https://szykun.com/services.html — Services & Sourcing
+- https://szykun.com/why-us.html — Why YUNKUN
+- https://szykun.com/process.html — How We Work
+- https://szykun.com/faq.html — Frequently Asked Questions
+- https://szykun.com/contact.html — Contact YUNKUN
 
 Edit any page in generator.html, then re-export the ZIP and replace all files on GitHub.

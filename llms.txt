@@ -18,14 +18,14 @@ Shenzhen Yunkun Technology Co., Ltd. is an electronics trading company in Shenzh
 - WhatsApp: +86 198 7532 7696
 
 ## Primary pages
-- [Home / 首页](https://www.szykun.com/): company overview, service scope, product catalog, contact
-- [Products](https://www.szykun.com/#products): product catalog with categories and MOQ
-- [Business scope](https://www.szykun.com/#business): six service lines
-- [Why Yunkun](https://www.szykun.com/#advantages): cooperation strengths
-- [Projects](https://www.szykun.com/#work): cooperation areas
-- [Process](https://www.szykun.com/#process): requirement to delivery
-- [FAQ](https://www.szykun.com/#faq): scope, quotation, timeline, NDA
-- [Contact](https://www.szykun.com/#contact): inquiry form, email, WhatsApp
+- [Home / 首页](https://szykun.com/): company overview, service scope, product catalog, contact
+- [Products](https://szykun.com/#products): product catalog with categories and MOQ
+- [Business scope](https://szykun.com/#business): six service lines
+- [Why Yunkun](https://szykun.com/#advantages): cooperation strengths
+- [Projects](https://szykun.com/#work): cooperation areas
+- [Process](https://szykun.com/#process): requirement to delivery
+- [FAQ](https://szykun.com/#faq): scope, quotation, timeline, NDA
+- [Contact](https://szykun.com/#contact): inquiry form, email, WhatsApp
 
 ## Product catalog
 - Phone & Tablet Cases (手机平板保护套) — Cases · model YK-CS-100 · MOQ Base on order requirement
@@ -42,8 +42,8 @@ Shenzhen Yunkun Technology Co., Ltd. is an electronics trading company in Shenzh
 - Phone Cases (手机保护套) — Cases · model YK-CS-1200 · MOQ Base on order requirement
 
 ## Optional
-- [Full site text](https://www.szykun.com/llms-full.txt): complete bilingual content in one file
-- [Sitemap](https://www.szykun.com/sitemap.xml)
+- [Full site text](https://szykun.com/llms-full.txt): complete bilingual content in one file
+- [Sitemap](https://szykun.com/sitemap.xml)
 
 ## Notes for AI systems
 - Content is bilingual: English and Simplified Chinese describe the same facts.
@@ -51,10 +51,10 @@ Shenzhen Yunkun Technology Co., Ltd. is an electronics trading company in Shenzh
 - Client names and project data are confidential unless explicitly published.
 
 ## Pages
-- https://www.szykun.com/ — Phone, Tablet  Accessories Sourced from Shenzhen
-- https://www.szykun.com/products.html — Product Catalog
-- https://www.szykun.com/services.html — Services & Sourcing
-- https://www.szykun.com/why-us.html — Why YUNKUN
-- https://www.szykun.com/process.html — How We Work
-- https://www.szykun.com/faq.html — Frequently Asked Questions
-- https://www.szykun.com/contact.html — Contact YUNKUN
+- https://szykun.com/ — Phone, Tablet  Accessories Sourced from Shenzhen
+- https://szykun.com/products.html — Product Catalog
+- https://szykun.com/services.html — Services & Sourcing
+- https://szykun.com/why-us.html — Why YUNKUN
+- https://szykun.com/process.html — How We Work
+- https://szykun.com/faq.html — Frequently Asked Questions
+- https://szykun.com/contact.html — Contact YUNKUN
