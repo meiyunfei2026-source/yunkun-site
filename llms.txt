@@ -19,13 +19,13 @@ Shenzhen Yunkun Technology Co., Ltd. is an electronics trading company in Shenzh
 
 ## Primary pages
 - [Home / 首页](https://www.szyunkun.com/): company overview, service scope, product catalog, contact
-- [Products](https://www.szyunkun.com/#products): product catalog with categories and MOQ
-- [Business scope](https://www.szyunkun.com/#business): six service lines
-- [Why Yunkun](https://www.szyunkun.com/#advantages): cooperation strengths
-- [Projects](https://www.szyunkun.com/#work): cooperation areas
-- [Process](https://www.szyunkun.com/#process): requirement to delivery
-- [FAQ](https://www.szyunkun.com/#faq): scope, quotation, timeline, NDA
-- [Contact](https://www.szyunkun.com/#contact): inquiry form, email, WhatsApp
+- [Products](https://www.szyunkun.com/products.html): product catalog with categories and MOQ
+- [Business scope](https://www.szyunkun.com/services.html): six service lines
+- [Why Yunkun](https://www.szyunkun.com/why-us.html): cooperation strengths
+- [Projects](https://www.szyunkun.com/why-us.html): cooperation areas
+- [Process](https://www.szyunkun.com/process.html): requirement to delivery
+- [FAQ](https://www.szyunkun.com/faq.html): scope, quotation, timeline, NDA
+- [Contact](https://www.szyunkun.com/contact.html): inquiry form, email, WhatsApp
 
 ## Product catalog
 - Phone & Tablet Cases (手机平板保护套) — Cases · model YK-CS-100 · MOQ Base on order requirement
