@@ -153,7 +153,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - MOQ: Base on order requirement
 - Material: TPU, PC
 - Scratch-Resistant Magnetic 2-in-1 (With a camera button)
-- Image: images/product-1-1798601566217.jpg
+- Image: images/product-1-1798606944011.jpg
 
 ### 8.2 Phone Stands / 手机支架
 
@@ -164,7 +164,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Material: Metal+Silicon
 - Product size: 8.3x8.3x13.5cm
 - Product color: Gun Grey
-- Image: images/product-2-1798601628019.jpg
+- Image: images/product-2-1798606944012.jpg
 
 ### 8.3 Wireless Charger / 无线充电器
 
@@ -178,7 +178,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Product input: 5V/2A,9V/2A
 - Product Output: 5W / 7.5W / 10W / 15W
 - Charge efficiency: ≥73%
-- Image: images/product-3-1798601566219.jpg
+- Image: images/product-3-1798606944013.jpg
 
 ### 8.4 3-in-1 Magnetic Wireless Power Bank / 3合1磁吸无线充移动电源
 
@@ -200,7 +200,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Built-in cable Apple output: 5V/2A
 - Wireless charging output: 15W (MAX)
 - Suitable for: mobile phones, headphones, watches
-- Image: images/product-4-1798601566219.jpg
+- Image: images/product-4-1798606944013.jpg
 
 ### 8.5 Bluetooth Earbuds / 蓝牙耳机
 
@@ -219,7 +219,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Standby Time: approx. 140 hours
 - Colors: Black, Silver, Blue, Green, Pink
 - Features: Bluetooth playback, volume control, track skipping, answer/reject calls, end calls, redial, Bluetooth
-- Image: images/product-5-1798601566221.jpg
+- Image: images/product-5-1798606944014.jpg
 
 ### 8.6 Multi Port Car Chargers / 多口车载充电器
 
@@ -235,7 +235,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Material: PC+ABS
 - Product weight: 35g
 - Product size: 76*45*45mm
-- Image: images/product-6-1798601566221.jpg
+- Image: images/product-6-1798606944014.jpg
 
 ### 8.7 Type-C Cable / Type-C 数据线
 
@@ -245,7 +245,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - MOQ: Base on order requirement
 - Material: aluminium alloy+Two-ply nylon thread
 - Cable length: 1M
-- Image: images/product-7-1798601566221.jpg
+- Image: images/product-7-1798606944015.jpg
 
 ### 8.8 Type-C Hub / Type-C 集线器
 
@@ -257,7 +257,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Material: aluminium alloy
 - Product size: 19.5cm17.2mm*7.4mm
 - Product weight: 16.7g
-- Image: images/product-8-1798601566222.jpg
+- Image: images/product-8-1798606944015.jpg
 
 ### 8.9 Bluetooth Speaker / 蓝牙音箱
 
@@ -274,7 +274,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Material: ABS+PC
 - Speaker size: φ101*126.3mm
 - Microphone size: Φ 38*135mm
-- Image: images/product-9-1798601566222.jpg
+- Image: images/product-9-1798606944015.jpg
 
 ### 8.10 TWS Earphones with ANC+Touch Screen / 主动降噪和触控屏功能的TWS耳机
 
@@ -292,7 +292,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Charging Time: Earbuds approx. 1.5 hours, Charging Case approx. 2 hours
 - Bluetooth Range: >10 m
 - Product Colors: White, Black
-- Image: images/product-10-1798601566222.jpg
+- Image: images/product-10-1798606944015.jpg
 
 ### 8.11 Car Phone Stand / 车载手机支架
 
@@ -310,7 +310,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - · N52 high-performance neodymium magnet
 - · 360° rotatable
 - · Compatible with a wide range of flat, smooth surfaces
-- Image: images/product-11-1798601566222.jpg
+- Image: images/product-11-1798606944016.jpg
 
 ### 8.12 Phone Cases / 手机保护套
 
@@ -319,7 +319,7 @@ A. Send the product category, reference photos or links, target quantity and des
 - Spec: Zip-up duvet / 拉链式羽绒被
 - MOQ: Base on order requirement
 - Material: TPU
-- Image: images/product-12-1798601566223.jpg
+- Image: images/product-12-1798606944016.jpg
 
 ## 9. Contact
 
