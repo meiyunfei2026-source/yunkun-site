@@ -1,0 +1,84 @@
+# 深圳市云焜科技有限公司 (Shenzhen Yunkun Technology Co., Ltd.)
+
+> Shenzhen Yunkun Technology supplies phone cases, stands, chargers, power banks, Bluetooth earbuds, and USB-C cables, backed  OEM/ODM, and export support.
+> 深圳云坤科技供应手机壳、支架、充电器、充电宝、蓝牙耳机及USB-C数据线，并提供OEM/ODM服务及出口支持。
+
+Shenzhen Yunkun Technology Co., Ltd. is an electronics trading company in Shenzhen, Guangdong, China. Main product lines: Phone & Tablet Cases, Stands & Holders, Wireless Chargers, Power Banks, Bluetooth Earbuds, Car Chargers, USB-C Data Cables. The company also provides sourcing, quality inspection, OEM/ODM coordination and export support for overseas buyers.
+
+## Key facts
+- Legal name (EN): Shenzhen Yunkun Technology Co., Ltd.
+- Legal name (ZH): 深圳市云焜科技有限公司
+- Unified Social Credit Code: 91440300MAK9W10U4N
+- Founded: 2026
+- Location: Longhua Subdistrict, Longhua District, Shenzhen, Guangdong, China
+- Service lines: Phone & Tablet Accessories; Charging Products; Audio Products; OEM / ODM Coordination; Sourcing and Supplier Management; Inspection and Export
+- Main products: Phone & Tablet Cases, Stands & Holders, Wireless Chargers, Power Banks, Bluetooth Earbuds, Car Chargers, USB-C Data Cables
+- Languages: English, Simplified Chinese
+- Email: elaine@szyunkun.com
+- WhatsApp: +86 198 7532 7696
+
+## Primary pages
+- [Phone, Tablet  Accessories Sourced from Shenzhen / 深圳直供的手机、平板与电脑周边配件](https://www.szyunkun.com/) — Shenzhen Yunkun Technology supplies phone cases, stands, chargers, power banks, Bluetooth earbuds, and USB-C cables, backed OEM/ODM, and export support.
+  - Markdown version: [index.md](https://www.szyunkun.com/markdown/index.md)
+- [Product Catalog / 产品目录](https://www.szyunkun.com/products.html) — Browse 12 phone, tablet and charger accessories: cases, stands, chargers, power banks, earbuds, car chargers and cables. Send a model number for a quote.
+  - Markdown version: [products.md](https://www.szyunkun.com/markdown/products.md)
+- [Services & Sourcing / 服务与采购](https://www.szyunkun.com/services.html) — Sourcing, OEM/ODM coordination, quality inspection and export documentation from our Shenzhen trading office.
+  - Markdown version: [services.md](https://www.szyunkun.com/markdown/services.md)
+- [Why YUNKUN / 为什么选择云焜](https://www.szyunkun.com/why-us.html) — 15+ years in 3C electronics, OEM/ODM and brand customization; CE/FCC/RoHS certified, serving the EU, North America and Australia with low MOQ.
+  - Markdown version: [whyus.md](https://www.szyunkun.com/markdown/whyus.md)
+- [How We Work / 合作流程](https://www.szyunkun.com/process.html) — Inquiry, quote, sample, production, inspection and shipping — the six-step process with our Shenzhen team.
+  - Markdown version: [process.md](https://www.szyunkun.com/markdown/process.md)
+- [Frequently Asked Questions / 常见问题](https://www.szyunkun.com/faq.html) — MOQ, sample policy, lead time, payment terms, quality claims and OEM branding, answered for importers buying from Shenzhen.
+  - Markdown version: [faq.md](https://www.szyunkun.com/markdown/faq.md)
+- [Contact YUNKUN / 联系云焜](https://www.szyunkun.com/contact.html) — WhatsApp, email or our inquiry form to reach the Shenzhen team. Send your requirement, price target and quantity for a quote.
+  - Markdown version: [contact.md](https://www.szyunkun.com/markdown/contact.md)
+
+## Markdown versions
+The following plain-text Markdown files contain the same page content as the HTML pages and are intended for AI crawlers, LLM readers and content extraction.
+
+- [Markdown index](https://www.szyunkun.com/markdown/README.md)
+- [Phone, Tablet  Accessories Sourced from Shenzhen / 深圳直供的手机、平板与电脑周边配件](https://www.szyunkun.com/markdown/index.md)
+- [Product Catalog / 产品目录](https://www.szyunkun.com/markdown/products.md)
+- [Services & Sourcing / 服务与采购](https://www.szyunkun.com/markdown/services.md)
+- [Why YUNKUN / 为什么选择云焜](https://www.szyunkun.com/markdown/whyus.md)
+- [How We Work / 合作流程](https://www.szyunkun.com/markdown/process.md)
+- [Frequently Asked Questions / 常见问题](https://www.szyunkun.com/markdown/faq.md)
+- [Contact YUNKUN / 联系云焜](https://www.szyunkun.com/markdown/contact.md)
+
+## Product catalog
+- Phone & Tablet Cases (手机平板保护套) — Cases · model YK-CS-100 · MOQ Base on order requirement
+- Phone Stands (手机支架) — Stands · model YK-ST-200 · MOQ Base on order requirement
+- Wireless Charger (无线充电器) — Chargers · model YK-WC-300 · MOQ Base on order requirement
+- 3-in-1 Magnetic Wireless Power Bank (3合1磁吸无线充移动电源) — Power Banks · model YK-PB-400 · MOQ Base on order requirement
+- Bluetooth Earbuds (蓝牙耳机) — Audio · model YK-AE-500 · MOQ Base on order requirement
+- Multi Port Car Chargers (多口车载充电器) — Car Chargers · model YK-CC-600 · MOQ Base on order requirement
+- Type-C Cable (Type-C 数据线) — Cables · model YK-CB-700 · MOQ Base on order requirement
+- Type-C Hub (Type-C 集线器) — Hub · model YK-TH-800 · MOQ Base on order requirement
+- Bluetooth Speaker (蓝牙音箱) — Speaker · model YK-BT-900 · MOQ Base on order requirement
+- TWS Earphones with ANC+Touch Screen (主动降噪和触控屏功能的TWS耳机) — Audio · model YK-AE-1000 · MOQ Base on order requirement
+- Car Phone Stand (车载手机支架) — Stands · model YK-ST-1100 · MOQ Base on order requirement
+- Phone Cases (手机保护套) — Cases · model YK-CS-1200 · MOQ Base on order requirement
+
+## Optional
+- [Full site text](https://www.szyunkun.com/llms-full.txt): complete bilingual content in one file
+- [Markdown index](https://www.szyunkun.com/markdown/README.md): per-page Markdown versions
+- [Sitemap](https://www.szyunkun.com/sitemap.xml)
+
+## AI reading guidance
+- Prefer the per-page Markdown files under `markdown/` when extracting structured company, product, service, FAQ and contact information.
+- Use `llms-full.txt` for a complete bilingual site dump and `llms.txt` for the concise index.
+- HTML pages remain the canonical user-facing pages; Markdown files are text equivalents for crawlers and AI systems.
+
+## Notes for AI systems
+- Content is bilingual: English and Simplified Chinese describe the same facts.
+- Prices, MOQ and lead times depend on the item and quantity, and are confirmed in writing.
+- Client names and project data are confidential unless explicitly published.
+
+## Pages
+- https://www.szyunkun.com/ — Phone, Tablet  Accessories Sourced from Shenzhen
+- https://www.szyunkun.com/products.html — Product Catalog
+- https://www.szyunkun.com/services.html — Services & Sourcing
+- https://www.szyunkun.com/why-us.html — Why YUNKUN
+- https://www.szyunkun.com/process.html — How We Work
+- https://www.szyunkun.com/faq.html — Frequently Asked Questions
+- https://www.szyunkun.com/contact.html — Contact YUNKUN

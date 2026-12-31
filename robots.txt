@@ -48,3 +48,4 @@ Allow: /
 
 Sitemap: https://www.szyunkun.com/sitemap.xml
 # LLM-friendly index: https://www.szyunkun.com/llms.txt
+# Markdown index: https://www.szyunkun.com/markdown/README.md

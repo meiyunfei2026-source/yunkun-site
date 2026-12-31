@@ -15,6 +15,7 @@
 - `llms-full.txt` 面向 AI 助手的完整正文
 - `robots.txt` 放行主流 AI 爬虫
 - `sitemap.xml` 站点地图
+- `markdown/` 每个页面对应的 Markdown 版本，含 `markdown/README.md` 索引
 - `.nojekyll` 跳过 GitHub 的 Jekyll 处理
 
 ## 上传 GitHub Pages
@@ -66,5 +67,8 @@
 - https://www.szyunkun.com/process.html — How We Work
 - https://www.szyunkun.com/faq.html — Frequently Asked Questions
 - https://www.szyunkun.com/contact.html — Contact YUNKUN
+
+## Markdown
+The ZIP now includes a `markdown/` folder with one `.md` file for every page, `markdown/README.md` as the index and `markdown/llms.txt` as a copy of the AI index. Each HTML page also links to its Markdown version in the footer and metadata.
 
 Edit any page in generator.html, then re-export the ZIP and replace all files on GitHub.
